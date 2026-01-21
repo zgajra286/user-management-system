@@ -57,34 +57,6 @@ include 'db.php';
 
 <div id="pagination" class="mt-3 d-flex justify-content-center"></div>
 
-
-
-<tr>
-<td><?= $row['ID'] ?></td>
-<td><?= htmlspecialchars($row['Firstname']); ?></td>
-<td><?= $row['Lastname'] ?></td>
-<td><?= $row['Department'] ?></td>
-<td><?= $row['Email'] ?></td>
-<td><?= $row['City'] ?></td>
-
-<td>
-<a href="update_users.php?ID=<?= $row['ID'] ?>"
-   class="btn btn-sm btn-outline-primary">
-   Update
-</a>
-
-<a href="delete_users.php?ID=<?= $row['ID'] ?>"
-   class="btn btn-sm btn-outline-danger"
-   onclick="return confirm('Are you sure?')">
-   Delete
-</a>
-</td>
-
-</tr>
-
-
-</table>
-</div>
 <script>
 function loadUsers(page = 1) {
     fetch("fetch_users.php?page=" + page)
